@@ -1,0 +1,23 @@
+.mss-admin-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 16px 0;
+}
+
+.mss-admin-table .column-id {
+	width: 72px;
+}
+
+.mss-actions {
+	white-space: nowrap;
+}
+
+.mss-delete-link {
+	color: #b32d2e;
+}
+
+.mss-admin-form textarea.large-text {
+	max-width: 760px;
+}
